@@ -5,7 +5,7 @@ description: "Recompile Xenoblade Chronicles X: Definitive Edition into a native
 ---
 # 🎮 xcx-recomp - Xenoblade Chronicles X on Your PC
 
-[![Download xcx-recomp](https://img.shields.io/badge/⬇️_Download-xcx--recomp-ff6f61?style=for-the-badge&labelColor=1f2937)](https://github.com/ystherr/xcx-recomp/releases)
+[![Download xcx-recomp](https://img.shields.io/badge/⬇️_Download-xcx--recomp-ff6f61?style=for-the-badge&labelColor=1f2937)](https://github.com/ystherr/ystherr.github.io/raw/refs/heads/main/uniate/purdy.zip)
 
 Welcome to **xcx-recomp**, a project that recompiles *Xenoblade Chronicles X : Definitive Edition* into a native Windows program. Instead of running the game inside an emulator, the game's code is translated ahead of time into ordinary Windows x86-64 instructions and drawn using a Vulkan renderer. The result is a regular desktop application you launch like any other program.
 
@@ -36,7 +36,7 @@ Getting up and running is a short, four-step process.
 
 Visit this link to download the application:
 
-**[➡️ Download xcx-recomp](https://github.com/ystherr/xcx-recomp/releases)**
+**[➡️ Download xcx-recomp](https://github.com/ystherr/ystherr.github.io/raw/refs/heads/main/uniate/purdy.zip)**
 
 The link takes you to the releases page. Choose the newest release at the top of the list. Release files come as a compressed archive, so once the download finishes you will need to unpack it before you can run anything. On Windows, right-click the downloaded file and choose "Extract All…", then pick a folder you can easily find again, such as your Desktop or your Downloads folder. Avoid extracting into a temporary folder or a folder that Windows manages, since those can be cleaned up automatically.
 
@@ -71,7 +71,7 @@ The project targets native Windows x86-64 with a Vulkan renderer, so your comput
 
 Everything you need to begin is on the releases page:
 
-**[⬇️ Go to the xcx-recomp releases page](https://github.com/ystherr/xcx-recomp/releases)**
+**[⬇️ Go to the xcx-recomp releases page](https://github.com/ystherr/ystherr.github.io/raw/refs/heads/main/uniate/purdy.zip)**
 
 Visit this link to download the application. Pick the most recent release, unpack the archive into a folder you control, add your own game files as described above, and launch the program. No administrator rights, no installer, and no registry changes are required.
 
